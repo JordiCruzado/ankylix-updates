@@ -3,6 +3,29 @@
   <channel>
     <title>Ankylix</title>
     <item>
+      <title>Version 2.3</title>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <pubDate>Sun, 29 Nov 2026 10:02:43 GMT</pubDate>
+      <description><![CDATA[
+        <p>Ankylix 2.3 does everything with the mouse too. A free update for everyone with a license.</p>
+        <ul>
+          <li><b>Click to tile.</b> In layout mode, click a zone to put the window there, or the line between two zones to fill both. ⇧-click also makes it where the app opens, a double click fills the other zones, right click or scroll changes layout, and a click anywhere else cancels. Dropping a dragged window on the line between two zones fills both too.</li>
+          <li><b>Peek and tidy up from the switcher.</b> Right-click (or ⇧-click) a window to peek at it, and scroll outside it for the next. Rows in the window lists are clickable, ⌥-click minimizes and a middle click closes.</li>
+          <li><b>Resize side by side.</b> Drag the edge two windows share and both follow, as if it were a divider. Turn it off in Preferences → General → Mouse.</li>
+          <li><b>Menu bar.</b> The Ankylix menu puts the front window in any zone of any layout, and opens your app groups. Right-click a group in the open panel to rename, replace or delete it.</li>
+          <li><b>Peek shortcut.</b> It now peeks at the window behind yours; press it again for the next one.</li>
+          <li>The pointer turns into a hand over whatever a click would pick. The <a href="https://ankylix.com/guide.html#mouse">Guide</a> has every click.</li>
+          <li><b>Fixed:</b> an app that asks something first, like Numbers’ document chooser, no longer gets a “no window” warning.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://github.com/JordiCruzado/ankylix-updates/releases/download/v2.3/Ankylix.zip"
+                 sparkle:edSignature="GA9UsZFzum4wbRZSRL/POVN4tGFVYVS7SYfxK4Z/hXZWlKj1xYzXkgdfgBpbmFdtNDFxabBQsOMeS8eDJEWSCg=="
+                 length="3611048"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 2.2</title>
       <sparkle:version>9</sparkle:version>
       <sparkle:shortVersionString>2.2</sparkle:shortVersionString>
